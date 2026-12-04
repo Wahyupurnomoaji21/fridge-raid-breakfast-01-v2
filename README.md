@@ -1,8 +1,8 @@
 # Fridge Raid Breakfast v2
 
 [![Fridge Raid Breakfast](https://make.fun/badge/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6.svg)](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6)
-[![Rank](https://make.fun/badge/Wahyupurnomoaji21/fridge-raid-breakfast-01-v2/rank.svg)](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6)
-[![Reward](https://make.fun/badge/Wahyupurnomoaji21/fridge-raid-breakfast-01-v2/reward.svg)](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6)
+[![Rank](https://make.fun/badge/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6/Wahyupurnomoaji21/fridge-raid-breakfast-01-v2/rank.svg)](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6)
+[![Reward](https://make.fun/badge/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6/Wahyupurnomoaji21/fridge-raid-breakfast-01-v2/reward.svg)](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6)
 
 make.fun bounty entry: **Fridge Raid Breakfast: The $5 Student Recipe Contest**.
 
